@@ -8,6 +8,8 @@ FE into Natural; Def/Harass into Mass Tier 2/3
 
 ## branch into rifles MK 2nd
 
+## militz for creep clashing efforts while breeding Rifles 
+
 
 # variants
 Terenas **TS**, Forward Farm; Militz Merc Camp
