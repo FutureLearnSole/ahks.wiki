@@ -6,5 +6,8 @@ Alt,Rax,Farm,Farm 12 dudes (Std)
 
 FE into Natural; Def/Harass into Mass Tier 2/3 
 
+## branch into rifles MK 2nd
+
+
 # variants
 Terenas **TS**, Forward Farm; Militz Merc Camp
