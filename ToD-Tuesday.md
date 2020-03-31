@@ -13,3 +13,4 @@ FE into Natural; Def/Harass into Mass Tier 2/3
 
 # variants
 Terenas **TS**, Forward Farm; Militz Merc Camp
+Echo Isles wall off with AT to counter FS harass
