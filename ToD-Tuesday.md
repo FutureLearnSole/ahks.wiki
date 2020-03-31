@@ -10,6 +10,7 @@ FE into Natural; Def/Harass into Mass Tier 2/3
 
 ## militz for creep clashing efforts while breeding Rifles 
 
+## ying yang  if the opp expos then build up unit count and crush them
 
 # variants
 Terenas **TS**, Forward Farm; Militz Merc Camp
